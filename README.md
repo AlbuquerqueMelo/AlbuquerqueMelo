@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=550&lines=Computer+Networks+student;Network+and+Security" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=550&lines=Computer+Networks+student;Network+and+Security;Linux+and+Tools;Industrial+automation;Industrial+textile+apprentice" />
 </p>
 
 <p align="center">
