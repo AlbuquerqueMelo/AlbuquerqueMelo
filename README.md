@@ -15,6 +15,15 @@
 
 ## Tech stack
 
+<p align="left">
+  <a href="https://www.credly.com/badges/97dc7067-5498-474f-97a8-c9f2db79c5f4/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/f7387386-553c-4be5-b3f3-077f78152f31/Network_Security.png" alt="NetSec" width="140" />
+  </a>
+  <a href="https://www.credly.com/badges/SECOND-BADGE-ID-HERE/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="NetDef" width="140" />
+  </a>
+</p>
+
 **Learning**<br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![FreeCodeCamp](https://img.shields.io/badge/freecodecamp-%230A0A23.svg?style=for-the-badge&logo=freecodecamp&logoColor=white)
