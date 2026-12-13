@@ -15,8 +15,9 @@
 
 ## Tech stack
 
-**Networking**<br>
+**Learning**<br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+[![SadServers Level](https://img.shields.io/badge/SadServers-Learning-455A64?style=for-the-badge&labelColor=FFC400&logo=githubcopilot&logoColor=1A237E&logoSize=auto)](https://sadservers.com)
 
 **Systems & virtualization**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
