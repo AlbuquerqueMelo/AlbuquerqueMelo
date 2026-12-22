@@ -19,11 +19,11 @@
   <a href="https://www.credly.com/badges/97dc7067-5498-474f-97a8-c9f2db79c5f4/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/f7387386-553c-4be5-b3f3-077f78152f31/Network_Security.png" alt="NetSec" width="140" />
   </a>
-  <a href="https://www.credly.com/badges/SECOND-BADGE-ID-HERE/public_url" target="_blank">
+  <a href="https://www.credly.com/badges/37239d28-eaa1-4473-8018-ae3a93279607/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="NetDef" width="140" />
   </a>
-  <a href="https://www.credly.com/badges/SECOND-BADGE-ID-HERE/public_url" target="_blank">
-    <img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" alt="NetDef" width="140" />
+  <a href="https://www.credly.com/badges/f1ad6928-394b-4875-8f3b-c97c0c29e770/public_url" target="_blank">
+    <img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" alt="ITN" width="140" />
   </a>
 </p>
 
