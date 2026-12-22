@@ -23,7 +23,7 @@
     <img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="NetDef" width="140" />
   </a>
   <a href="https://www.credly.com/badges/SECOND-BADGE-ID-HERE/public_url" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="NetDef" width="140" />
+    <img src="https://images.credly.com/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" alt="NetDef" width="140" />
   </a>
 </p>
 
